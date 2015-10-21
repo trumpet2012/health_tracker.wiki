@@ -1,8 +1,12 @@
+### Task List
 This is the todo list of things that need to be implemented to finish the project.
 
-    [ ] Create profile model that will contain user information
-    [ ] Create a health record model that will contain health information such as calories and any exercise activities
-    [ ] Create the home page
-    [ ] Create the user profile page
-    [ ] Create a page for allowing users to add new health records
-    [ ] Create a page that will allow users to locate other users in the system
+#### Model Tasks
+- [ ] Create profile model that will contain user information
+- [ ] Create a health record model that will contain health information such as calories and any exercise activities
+
+#### Template Tasks
+- [ ] Create the home page
+- [ ] Create the user profile page
+- [ ] Create a page for allowing users to add new health records
+- [ ] Create a page that will allow users to locate other users in the system
