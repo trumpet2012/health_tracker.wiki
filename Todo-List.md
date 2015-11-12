@@ -17,7 +17,7 @@ This is the todo list of things that need to be implemented to finish the projec
   - [ ] Add graphs to show the users health history
 - [ ] Create page to allow users to update their profile *(In Progress - Trent)*
 - [ ] Create a page for allowing users to add new health records
-- [ ] Create a page that will allow users to locate other users in the system
+- [ ] Create a page that will allow users to locate other users in the system *(In Progress - Alex)*
   - [ ] Created template
   - [ ] Implement pagination, for navigating through a lot of profiles
   - [ ] Implement the search functionality to allow users to search for profiles by name
