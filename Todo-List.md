@@ -5,8 +5,8 @@ This is the todo list of things that need to be implemented to finish the projec
 - [ ] Create profile model that will contain user information
   - [x] Created initial profile
 - [x] Create a health record model that will contain health information such as calories and any exercise activities
-- [ ] Add height and weight information for a profile
-- [ ] Add a BMI score calculator that will be used to let the user know how healthy they are
+- [x] Add height and weight information for a profile
+- [x] Add a BMI score calculator that will be used to let the user know how healthy they are
 
 #### Template Tasks
 - [ ] Create the home page
