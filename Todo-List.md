@@ -20,4 +20,5 @@ This is the todo list of things that need to be implemented to finish the projec
 - [ ] Create a page that will allow users to locate other users in the system *(In Progress - Alex)*
   - [x] Created template
   - [x] Implement pagination, for navigating through a lot of profiles
-  - [ ] Implement the search functionality to allow users to search for profiles by name
+  - [x] Implement the search functionality to allow users to search for profiles by name
+  - [ ] Style that stuff
