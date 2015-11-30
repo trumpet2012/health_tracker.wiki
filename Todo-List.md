@@ -15,10 +15,10 @@ This is the todo list of things that need to be implemented to finish the projec
   - [x] Index view created
   - [x] Index template created
   - [ ] Add information to page
-- [ ] Create the user profile page
-  - [ ] Add graphs to show the users health history
-- [ ] Create page to allow users to update their profile *(In Progress - Trent)*
-- [ ] Create a page for allowing users to add new health records
+- [x] Create the user profile page
+  - [x] Add graphs to show the users health history
+- [x] Create page to allow users to update their profile
+- [x] Create a page for allowing users to add new health records
 - [ ] Create a page that will allow users to locate other users in the system
   - [x] Created template
   - [x] Implement pagination, for navigating through a lot of profiles
